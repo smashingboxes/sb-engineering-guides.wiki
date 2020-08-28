@@ -1,0 +1,53 @@
+= RiverIce - Getting Started
+
+RiverIce is a tool developed in house written to enable autonomy in Github while also keeping our organization secure. RiverIce was generated with the angular cli and currently deployed in our sb-tools Kubernetes cluster in AWS. 
+
+:toc:
+:imagesdir: images/riverice
+
+== Using RiverIce:
+
+1. Navigate to https://riverice.smashinglabs.net
+
+2. Select “Login” in the top right corner.
+
+3. You will be redirected to github and asked to authorize the application for use in your github account.
+
+.Authorize RiverIce to access Github 
+[#img-githubauth]
+[caption="Figure 1: "]
+image::githubauth.png[]
+
+4. Once you authorize the app, you will be redirected back to RiverIce.
+
+5. On the Create Repository screen, enter repository information:
+    a. Select “Product” or “Service”
+    b. Enter the Customer name
+    c. Enter the Product name
+    d. Enter the Subsystem name
+    e. Enter the Subsystem type 
+    
+NOTE: subsystem types include API, web application, command line application, mobile application, desktop application, and service. Each subsystem type will append a different string to the repository name:
+
+1. API: "-api"
+2. Web: "-www"
+3. Command line: "-cli"
+4. Mobile/ Desktop apps: "-app"
+5. Service: "-svc"
+
+
+.Entering information as above will create a repository named smashingboxes-rivericeguide-angular-www
+[#img-rivericecreate]
+[caption="Figure 2: "]
+image::rivericecreate.png[]
+
+6. Select submit. The next screen should confirm your repository was successfully created. If applicable, a new team will be created using the value of the "customer name" field. You will also be able to add additional members to the new team on this screen.
+
+7. Navigate to Github, to confirm you repository was successfully created.
+
+.Successful Creation of a new repository using RiverIce
+[#img-repocreated]
+[caption="Figure 3: "]
+image::repocreated.png[]
+
+
