@@ -1,4 +1,5 @@
 # Table of Contents
+* [Home][home]
 * [Technical documentation][techdocs]
 * [User Guides][userguides]
 
